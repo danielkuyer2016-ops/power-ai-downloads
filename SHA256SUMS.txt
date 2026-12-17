@@ -1,0 +1,2 @@
+ffb38a78ecd1317b9c5f3a9d0faf00d13c45bf34e95cf2bfe0551f058f762b49  Power-1.0.0.AppImage
+dc29bb2e746b9508ec7838a8feccb6372d34041fd8445615d83f6d6e61acee8d  power-ai_1.0.0_amd64.deb
