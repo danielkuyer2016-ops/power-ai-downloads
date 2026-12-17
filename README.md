@@ -1,31 +1,22 @@
-# Power AI downloads
+# Power AI
 
-Download the latest build from the [Releases page](https://github.com/danielkuyer2016-ops/power-ai-downloads/releases/latest).
+Download the source ZIP from [this repository](https://github.com/danielkuyer2016-ops/power-ai-downloads/archive/refs/heads/main.zip).
 
-## Linux (x86-64)
+## Run it
 
-The current release contains:
+1. Install Python 3.
+2. Download and extract the ZIP.
+3. Keep `Power AI.py`, `power-icon-tech.svg`, and `power-icon-tech.png` together.
+4. Run `python3 "Power AI.py"` (on Windows, try `py "Power AI.py"`).
+5. In the browser, open **API keys** and enter a key from an AI provider.
 
-- **AppImage** — download `Power-1.0.0.AppImage`, make it executable, then run it:
+The app uses Python's standard library and needs an internet connection to contact
+the AI providers. API keys are stored locally on the computer, not in this repository.
 
-  ```sh
-  chmod +x Power-1.0.0.AppImage
-  ./Power-1.0.0.AppImage
-  ```
+## Store availability
 
-- **Debian/Ubuntu** — download `power-ai_1.0.0_amd64.deb`, then install it:
-
-  ```sh
-  sudo apt install ./power-ai_1.0.0_amd64.deb
-  ```
-
-Python 3 must be installed and available as `python3`; the desktop package starts
-Power's local server with the system Python. On first launch, open **API keys** and
-enter at least one provider key. Keys stay on the computer and are not part of this
-download.
-
-## Other platforms
-
-Android, iPhone/iPad, and Mac App Store builds are not published yet. The Android
-project still needs a secure public backend and Google Play signing/submission.
-Apple App Store and Mac App Store builds require macOS, Xcode, and Apple signing.
+This repository provides source code, not a signed installer. The Linux installer
+files are not attached because this account cannot publish GitHub Release assets.
+Google Play, iPhone/iPad App Store, and Mac App Store versions are not available yet.
+The mobile wrapper still needs a secure public backend, and store releases require
+developer accounts and platform signing.
